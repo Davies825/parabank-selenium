@@ -1,3 +1,4 @@
+
 package pe.edu.cibertec.parabank.questions;
 
 import net.serenitybdd.screenplay.Question;
@@ -8,7 +9,11 @@ public class ElTitulo {
 
     public static Question<String> deLaPagina() {
         return Question.about("el título de la página")
-                .answeredBy(actor -> TITULO.resolveFor(actor).waitUntilVisible().getText());
+                .answeredBy(actor ->
+                        TITULO.resolveFor(actor)
+                                .waitUntilVisible()
+                                .getText()
+                );
     }
 
     private ElTitulo() {
